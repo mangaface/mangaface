@@ -1,3 +1,3 @@
-##IDK Bruh ._.
+## IDK Bruh ._.
 
 ![banner](images/banner.png)
